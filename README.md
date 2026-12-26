@@ -1,5 +1,7 @@
 # FUDS International – Field Service Analytics
 
+[ https://fuds-dashboard.onrender.com/ ]
+
 A single-page analytics dashboard for **FUDS International**, a Mumbai-based electronic security and home automation company
 ([fudsinternational.com](https://fudsinternational.com)). It represents a Field Service Management (FSM) system and helps
 management monitor service tickets, technician performance, client ratings and operational trends.
